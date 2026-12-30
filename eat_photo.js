@@ -179,7 +179,7 @@ window.PHOTO={
 "a": "gin and tonic"
 },
 "9002": {
-"a": "hamburg steak with a fried egg",
-"own": "Our hamburg steak with a fried egg. Takeout comes in a container."
+"a": "the red awning at the entrance",
+"own": "Look for this red awning."
 }
 };
