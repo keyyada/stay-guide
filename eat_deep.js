@@ -1,4 +1,11 @@
 window.DEEP={
+"9002": {
+"h": "Our own kitchen: hamburg steak to take back to your room",
+"o": "The hand-shaped hamburg steak with a fried egg. The fried horse mackerel was featured in the food magazine dancyu, and the ginger pork is our best seller.",
+"d": "This is our own restaurant, open for more than 50 years and now in its second generation. It cooks yoshoku, Western dishes the way Japan makes them.",
+"t": "Takeout only, with no seats inside. Lunch 11:30 to 14:00 comes as a set with rice and miso soup. At dinner, 17:00 to 21:00, most dishes come without rice, so order it on the side.",
+"c": "Friday, Saturday, Sunday and public holidays"
+},
 "99": {
 "h": "Thick-cut tongue and towers of skirt steak",
 "o": "Thick beef tongue with salt, then the skirt steak (harami), which can come piled into a tower. The offal is fresh and mild if you want to try it.",
