@@ -55,14 +55,14 @@ footer{margin-top:36px;font-size:12px;color:var(--sub)}footer a{color:inherit}
 const LC={s:['Shinjuku Line','#5cb531'],a:['Asakusa Line','#e85298'],h:['Hanzomon Line','#8f76d6'],o:['Oedo Line','#b5287b'],k:['Keikyu Line','#2a8fce'],e:['Keisei Access Express','#1d5fb0'],w:['Walk','#8a94a0']},V='v/';
 const GO=[
 ['akb','Akihabara','秋葉原','4 min + 6 min walk','秋葉原へ行こう',[['s','Shinjuku Line','Morishita → Iwamotocho, 3rd stop','都営新宿線・3駅目'],['w','Walk to Akihabara','About 6 min from Iwamotocho','岩本町駅から歩いて約6分']]],
-['uen','Ueno','上野','8 min, no transfer','上野へ行こう',[['o','Oedo Line','Morishita → Ueno-okachimachi, 4th stop','都営大江戸線・4駅目'],['w','Walk to Ueno Park','From Ueno-okachimachi Station','上野御徒町駅から歩く']]],
-['tkj','Tsukiji','築地','11 min, no transfer','築地へ行こう',[['o','Oedo Line','Morishita → Tsukijishijo, 5th stop','都営大江戸線・5駅目'],['w','Walk to the Outer Market','From Tsukijishijo Station','築地市場駅から歩く']]],
-['asa','Asakusa','浅草','16 min, 1 transfer','浅草へ行こう',[['s','Shinjuku Line','Morishita → Bakuro-yokoyama','都営新宿線'],['w','Walk to the next station','Change at Higashi-nihombashi','となりの東日本橋駅へ歩く'],['a','Asakusa Line','Higashi-nihombashi → Asakusa','都営浅草線']]],
-['sky','Tokyo Skytree','スカイツリー','16 min, 1 transfer','スカイツリーへ行こう',[['s','Shinjuku Line','Morishita → Sumiyoshi','都営新宿線'],['h','Hanzomon Line','Sumiyoshi → Oshiage (Skytree)','住吉駅で東京メトロ半蔵門線に乗りかえ']]],
-['ttw','Tokyo Tower','東京タワー','18 min, no transfer','東京タワーへ行こう',[['o','Oedo Line','Morishita → Akabanebashi, 8th stop','都営大江戸線・8駅目'],['w','Walk to Tokyo Tower','From Akabanebashi Station','赤羽橋駅から歩く']]],
-['sjk','Shinjuku','新宿','18 min, no transfer','新宿へ行こう',[['s','Shinjuku Line','Morishita → Shinjuku, 10th stop','都営新宿線・10駅目']]],
-['gnz','Ginza','銀座','20 min, 1 transfer','銀座へ行こう',[['s','Shinjuku Line','Morishita → Bakuro-yokoyama','都営新宿線'],['w','Walk to the next station','Change at Higashi-nihombashi','となりの東日本橋駅へ歩く'],['a','Asakusa Line','Higashi-nihombashi → Higashi-ginza','都営浅草線']]],
-['sby','Shibuya','渋谷','28 min, 1 transfer','渋谷へ行こう',[['s','Shinjuku Line','Morishita → Kudanshita','都営新宿線'],['h','Hanzomon Line','Kudanshita → Shibuya','九段下駅で東京メトロ半蔵門線に乗りかえ']]]];
+['uen','Ueno','上野','8 min, direct train','上野へ行こう',[['o','Oedo Line','Morishita → Ueno-okachimachi, 4th stop','都営大江戸線・4駅目'],['w','Walk to Ueno Park','From Ueno-okachimachi Station','上野御徒町駅から歩く']]],
+['tkj','Tsukiji','築地','11 min, direct train','築地へ行こう',[['o','Oedo Line','Morishita → Tsukijishijo, 5th stop','都営大江戸線・5駅目'],['w','Walk to the Outer Market','From Tsukijishijo Station','築地市場駅から歩く']]],
+['asa','Asakusa','浅草','16 min, change trains once','浅草へ行こう',[['s','Shinjuku Line','Morishita → Bakuro-yokoyama','都営新宿線'],['w','Walk to the next station','Change at Higashi-nihombashi','となりの東日本橋駅へ歩く'],['a','Asakusa Line','Higashi-nihombashi → Asakusa','都営浅草線']]],
+['sky','Tokyo Skytree','スカイツリー','16 min, change trains once','スカイツリーへ行こう',[['s','Shinjuku Line','Morishita → Sumiyoshi','都営新宿線'],['h','Hanzomon Line','Sumiyoshi → Oshiage (Skytree)','住吉駅で東京メトロ半蔵門線に乗りかえ']]],
+['ttw','Tokyo Tower','東京タワー','18 min, direct train','東京タワーへ行こう',[['o','Oedo Line','Morishita → Akabanebashi, 8th stop','都営大江戸線・8駅目'],['w','Walk to Tokyo Tower','From Akabanebashi Station','赤羽橋駅から歩く']]],
+['sjk','Shinjuku','新宿','18 min, direct train','新宿へ行こう',[['s','Shinjuku Line','Morishita → Shinjuku, 10th stop','都営新宿線・10駅目']]],
+['gnz','Ginza','銀座','20 min, change trains once','銀座へ行こう',[['s','Shinjuku Line','Morishita → Bakuro-yokoyama','都営新宿線'],['w','Walk to the next station','Change at Higashi-nihombashi','となりの東日本橋駅へ歩く'],['a','Asakusa Line','Higashi-nihombashi → Higashi-ginza','都営浅草線']]],
+['sby','Shibuya','渋谷','28 min, change trains once','渋谷へ行こう',[['s','Shinjuku Line','Morishita → Kudanshita','都営新宿線'],['h','Hanzomon Line','Kudanshita → Shibuya','九段下駅で東京メトロ半蔵門線に乗りかえ']]]];
 const AIR=[
 ['hnd','Haneda Airport','羽田空港','45–55 min, 547&nbsp;yen','羽田空港から宿へ',[['k','Keikyu Line','Haneda T3 → Daimon (direct train)','京急線（都営浅草線に直通）'],['o','Oedo Line','Daimon → Morishita, 7th stop','都営大江戸線・両国方面・7駅目'],['w','Walk 1–2 min','Exit A4 (elevator: Exit A6)','A4出口から。エレベーターはA6出口']]],
 ['nrt','Narita Airport','成田空港','75–90 min, 1,414&nbsp;yen','成田空港から宿へ',[['e','Keisei Access Express','Narita → Higashi-nihombashi (direct)','京成線の「アクセス特急」で直通'],['s','Shinjuku Line','Bakuro-yokoyama → Morishita, 2nd stop','となりの馬喰横山駅へ歩き、都営新宿線で2駅'],['w','Walk 1–2 min','Exit A4 (elevator: Exit A6)','A4出口から。エレベーターはA6出口']]]];
